@@ -1,8 +1,8 @@
 # The World in One Day — Thursday 26 November 2026
 
 [![make.fun](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
-[![rank](https://make.fun/badge/news-image-20261126/rank.svg?repo=akbare12/news-26-b100-numbers)](https://make.fun/bounty/news-image-20261126)
-[![reward](https://make.fun/badge/news-image-20261126/reward.svg?repo=akbare12/news-26-b100-numbers)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/akbare12/news-26-b100-numbers/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/akbare12/news-26-b100-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
 One image that sums up the world's news of **Thursday 26 November 2026** — 50 stories across 12 regions, in a new layout (V96): masthead + DATE CHECK, the ALSO column first, three stacked hero bands beside a 2×5 card grid, a world-map strip, a timeline strip, and a sources footer.
 
